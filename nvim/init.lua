@@ -48,6 +48,7 @@ vim.opt.fillchars = 'eob: '
 vim.opt.listchars = { tab = '  ', trail = ' ', nbsp = ' ' }
 
 vim.o.exrc = true
+vim.opt.fileformat = "unix"
 
 vim.keymap.set('n', '<C-h>', '<C-w><C-h>', { desc = 'Move focus to the left window' })
 vim.keymap.set('n', '<C-l>', '<C-w><C-l>', { desc = 'Move focus to the right window' })
@@ -258,18 +259,18 @@ require('lazy').setup {
       },
       formatters_by_ft = {
         rust = { 'rustfmt', stop_after_first = true },
-        json = { 'biome', 'prettierd', stop_after_first = true },
-        jsonc = { 'biome', 'prettierd', stop_after_first = true },
-        yaml = { 'biome', 'prettierd', stop_after_first = true },
-        markdown = { 'biome', 'prettierd', stop_after_first = true },
+        json = { 'biome-check', 'prettierd', stop_after_first = true },
+        jsonc = { 'biome-check', 'prettierd', stop_after_first = true },
+        yaml = { 'biome-check', 'prettierd', stop_after_first = true },
+        markdown = { 'biome-check', 'prettierd', stop_after_first = true },
         lua = { 'stylua', stop_after_first = true },
-        javascript = { 'biome', 'prettierd', stop_after_first = true },
-        javascriptreact = { 'biome', 'prettierd', stop_after_first = true },
-        typescript = { 'biome', 'prettierd', stop_after_first = true },
-        typescriptreact = { 'biome', 'prettierd', stop_after_first = true },
+        javascript = { 'biome-check', 'prettierd', stop_after_first = true },
+        javascriptreact = { 'biome-check', 'prettierd', stop_after_first = true },
+        typescript = { 'biome-check', 'prettierd', stop_after_first = true },
+        typescriptreact = { 'biome-check', 'prettierd', stop_after_first = true },
         python = { 'black', stop_after_first = true },
-        css = { 'biome', 'prettierd', stop_after_first = true },
-        html = { 'biome', 'prettierd', stop_after_first = true },
+        css = { 'biome-check', 'prettierd', stop_after_first = true },
+        html = { 'biome-check', 'prettierd', stop_after_first = true },
       },
     },
   },
