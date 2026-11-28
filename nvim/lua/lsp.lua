@@ -2,13 +2,13 @@ vim.lsp.enable {
   'lua_ls',
   'jsonls',
   'clangd',
-  'ts_ls',
+  -- 'ts_ls',
   'eslint',
-  -- 'nil_ls', -- for nix
   'biome',
   'oxlint',
   'rust_analyzer',
   'bedrock_ls',
+  'vtsls',
   'gopls',
   'basedpyright'
 }
