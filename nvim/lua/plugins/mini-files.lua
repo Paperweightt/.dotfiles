@@ -31,5 +31,15 @@ return {
         require("mini.files").open(current_file, false)
       end
     end)
+
+    vim.keymap.set('n', '<C-CR>', function()
+      local entry = require("mini.files").get_fs_entry()
+
+      if entry.type == 'file' then
+        vim.system({ 'explorer.exe', entry.path }, { detach = true })
+      else
+        os.execute('start FPilot.exe ' .. entry.path)
+      end
+    end)
   end
 }
